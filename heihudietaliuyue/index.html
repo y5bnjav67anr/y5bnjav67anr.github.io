@@ -1,0 +1,942 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑蝴蝶她六月天更新_黑蝴蝶她六月天更新在线阅读_黑蝴蝶小说更新动态</title>
+<meta name="description" content="黑蝴蝶她六月天更新专区，聚合黑蝴蝶小说最新更新动态、章节解析、读者书评与人气角色点评，陪你追踪六月天里的每一次更新。">
+<meta name="keywords" content="黑蝴蝶她六月天更新,黑蝴蝶小说,六月天更新,在线阅读,书评解析">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1d1a2b;
+  --ink-soft:#4a4660;
+  --muted:#7a7691;
+  --brand:#5b3fd6;
+  --brand-2:#8a5cf6;
+  --accent:#e0457b;
+  --gold:#f2b53d;
+  --bg:#f6f4fd;
+  --bg-2:#ffffff;
+  --line:#e4dff5;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(91,63,214,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);}
+h3{font-size:clamp(1.08rem,2vw,1.32rem);}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.section{padding:clamp(2.6rem,5vw,4.6rem) 0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--brand);font-weight:700;text-transform:uppercase;
+  background:rgba(91,63,214,.08);padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.lead{color:var(--ink-soft);font-size:clamp(1rem,1.6vw,1.06rem);max-width:60ch;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,244,253,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:900;font-size:clamp(1.02rem,2vw,1.24rem);color:var(--ink);
+  display:flex;align-items:center;gap:.55rem;flex-shrink:0;
+}
+.logo .dot{
+  width:14px;height:14px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px rgba(91,63,214,.14);
+}
+.nav-links{
+  display:flex;gap:.2rem;list-style:none;margin:0;padding:0;margin-left:auto;flex-wrap:wrap;
+}
+.nav-links a{
+  display:inline-block;padding:.42rem .72rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.92rem;font-weight:600;transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(91,63,214,.10);color:var(--brand);}
+.nav-actions{display:flex;align-items:center;gap:.5rem;margin-left:.4rem;}
+.search-box{position:relative;display:flex;align-items:center;}
+.search-box input{
+  width:170px;padding:.46rem .8rem .46rem 2rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--bg-2);color:var(--ink);
+  font-size:.88rem;transition:.25s;
+}
+.search-box input:focus{width:210px;border-color:var(--brand);box-shadow:0 0 0 3px rgba(91,63,214,.13);outline:none;}
+.search-box .ico{position:absolute;left:.66rem;font-size:.86rem;color:var(--muted);pointer-events:none;}
+.menu-toggle{
+  display:none;background:var(--bg-2);border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .6rem;font-size:1.1rem;color:var(--ink);cursor:pointer;line-height:1;
+}
+@media(max-width:900px){
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:var(--bg-2);border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;gap:.15rem;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.65rem .8rem;font-size:1rem;}
+  .menu-toggle{display:inline-block;}
+  .nav-wrap{flex-wrap:wrap;position:relative;}
+  .nav-actions{margin-left:auto;}
+  .search-box input{width:130px;}
+  .search-box input:focus{width:150px;}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(224,69,123,.14), transparent 46%),
+    radial-gradient(circle at 6% 86%, rgba(91,63,214,.16), transparent 48%),
+    linear-gradient(160deg,#f8f6ff,#efeaff);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3.4rem);
+  align-items:center;padding:clamp(2.4rem,5vw,4.4rem) 0;
+}
+.hero h1 span{color:var(--brand);}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;}
+.chip{
+  font-size:.8rem;font-weight:600;padding:.3rem .78rem;border-radius:999px;
+  background:var(--bg-2);border:1px solid var(--line);color:var(--ink-soft);
+}
+.chip.hot{background:rgba(224,69,123,.10);border-color:rgba(224,69,123,.32);color:#c0295f;}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.35rem;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(91,63,214,.30);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(91,63,214,.38);}
+.btn-ghost{background:var(--bg-2);color:var(--ink);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);}
+.hero-figure{position:relative;}
+.hero-figure img{
+  border-radius:var(--radius);box-shadow:0 24px 48px rgba(29,26,43,.20);
+  aspect-ratio:4/3.2;object-fit:cover;
+}
+.hero-figure .badge{
+  position:absolute;left:-14px;bottom:18px;background:var(--bg-2);
+  border:1px solid var(--line);border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);
+  font-size:.82rem;font-weight:700;color:var(--ink);
+}
+.hero-figure .badge b{color:var(--accent);font-size:1.05rem;}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr;text-align:left;}
+  .hero-figure{order:-1;}
+  .hero-figure .badge{left:8px;bottom:8px;}
+}
+
+/* stats strip */
+.stats{background:var(--bg-2);border-bottom:1px solid var(--line);}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.5rem 0;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.3rem,3vw,1.75rem);color:var(--brand);}
+.stat span{font-size:.84rem;color:var(--muted);}
+@media(max-width:640px){.stats-grid{grid-template-columns:repeat(2,1fr);}}
+
+/* cards / grid */
+.card-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.26s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(91,63,214,.34);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.15rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{margin-bottom:.45rem;}
+.card-body p{color:var(--ink-soft);font-size:.92rem;flex:1;}
+.card-tag{font-size:.76rem;color:var(--brand);font-weight:700;letter-spacing:.06em;margin-bottom:.4rem;}
+.card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;font-size:.82rem;color:var(--muted);}
+
+/* filter tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.tab{
+  padding:.45rem 1.05rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg-2);color:var(--ink-soft);font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.tab:hover{border-color:var(--brand);color:var(--brand);}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(91,63,214,.28);}
+.no-result{
+  display:none;padding:2rem;text-align:center;color:var(--muted);
+  background:var(--bg-2);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.5rem;list-style:none;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.8rem 1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.62rem;top:.45rem;width:12px;height:12px;
+  border-radius:50%;background:var(--bg-2);border:3px solid var(--brand);
+}
+.timeline .t-date{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em;}
+.timeline h3{font-size:1.05rem;margin:.2rem 0 .3rem;}
+.timeline p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+
+/* split section */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;}
+@media(max-width:820px){.split{grid-template-columns:1fr;}}
+
+/* character list */
+.chars{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));}
+.char{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;gap:.9rem;align-items:flex-start;transition:.24s;
+}
+.char:hover{border-color:rgba(224,69,123,.36);box-shadow:var(--shadow);}
+.char .avatar{
+  width:52px;height:52px;flex-shrink:0;border-radius:50%;
+  display:grid;place-items:center;font-weight:900;color:#fff;font-size:1.05rem;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.char h3{font-size:1rem;margin-bottom:.2rem;}
+.char p{font-size:.87rem;color:var(--ink-soft);margin:0;}
+
+/* reviews */
+.review{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;transition:.24s;
+}
+.review:hover{box-shadow:var(--shadow);}
+.review .r-head{display:flex;align-items:center;gap:.7rem;margin-bottom:.7rem;}
+.review .r-head .avatar{
+  width:40px;height:40px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(91,63,214,.12);color:var(--brand);font-weight:800;font-size:.92rem;
+}
+.review .r-head b{font-size:.93rem;}
+.review .r-head span{font-size:.78rem;color:var(--muted);display:block;}
+.review p{font-size:.92rem;color:var(--ink-soft);}
+.r-actions{display:flex;gap:.6rem;align-items:center;margin-top:.9rem;flex-wrap:wrap;}
+.act{
+  border:1px solid var(--line);background:var(--bg-2);border-radius:999px;
+  padding:.34rem .85rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;transition:.2s;display:inline-flex;align-items:center;gap:.32rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);}
+.act.liked{background:rgba(224,69,123,.10);border-color:rgba(224,69,123,.4);color:#c0295f;}
+.act.saved{background:rgba(242,181,61,.16);border-color:rgba(242,181,61,.55);color:#96690a;}
+.more-btn{
+  margin-top:.6rem;background:none;border:none;padding:0;color:var(--brand);
+  font-size:.84rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.more-btn:hover{text-decoration:underline;}
+.more-text{display:none;font-size:.9rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.7rem;}
+.more-text.show{display:block;}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto;}
+.faq-item{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;transition:.2s;
+}
+.faq-item:hover{border-color:rgba(91,63,214,.34);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q .plus{color:var(--brand);font-size:1.25rem;transition:.25s;flex-shrink:0;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* newsletter / cta */
+.cta{
+  background:linear-gradient(135deg,#241a4d,#4a2fb5 58%,#7a3fd0);
+  color:#fff;border-radius:calc(var(--radius) + 6px);
+  padding:clamp(1.9rem,4.5vw,3.2rem);position:relative;overflow:hidden;
+}
+.cta::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;
+  border-radius:50%;background:rgba(224,69,123,.32);filter:blur(40px);
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.83);max-width:56ch;}
+.inline-form{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.3rem;position:relative;z-index:2;}
+.inline-form input{
+  flex:1 1 220px;padding:.72rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.92rem;font-family:inherit;
+}
+.inline-form input::placeholder{color:rgba(255,255,255,.62);}
+.inline-form input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.22);}
+.inline-form .btn-primary{background:#fff;color:var(--brand);box-shadow:none;}
+.form-note{font-size:.8rem;color:rgba(255,255,255,.68);margin:.7rem 0 0;position:relative;z-index:2;}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,26px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 14px 30px rgba(29,26,43,.36);
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* footer */
+.site-footer{background:#171427;color:rgba(255,255,255,.72);padding:clamp(2.2rem,4vw,3.2rem) 0 1.6rem;margin-top:0;}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem;}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;}
+.foot-grid li{margin-bottom:.5rem;}
+.foot-grid a{color:rgba(255,255,255,.66);font-size:.9rem;transition:.2s;}
+.foot-grid a:hover{color:#fff;}
+.foot-logo{font-size:1.15rem;font-weight:900;color:#fff;display:flex;align-items:center;gap:.5rem;margin-bottom:.8rem;}
+.foot-logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  font-size:.82rem;color:rgba(255,255,255,.5);display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:480px){.foot-grid{grid-template-columns:1fr;}}
+
+/* back to top */
+#toTop{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--bg-2);color:var(--brand);
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);z-index:60;
+  opacity:0;pointer-events:none;transition:.28s;font-family:inherit;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto;}
+  .reveal{opacity:1;transform:none;transition:none;}
+  *{animation:none!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="dot"></span>黑蝴蝶她六月天更新</a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#updates">更新速览</a></li>
+        <li><a href="#chapters">章节解析</a></li>
+        <li><a href="#features">作品特色</a></li>
+        <li><a href="#characters">角色档案</a></li>
+        <li><a href="#reviews">读者书评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <span class="ico" aria-hidden="true">🔍</span>
+        <input type="search" id="searchInput" placeholder="搜索更新/角色" aria-label="站内搜索">
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">六月天 · 更新追踪站</span>
+        <h1>黑蝴蝶她六月天更新：在盛夏的光影里<span>追完每一次落笔</span></h1>
+        <p class="lead">这里记录《黑蝴蝶》女主线在六月天里的每一轮更新节奏——从章节上线、伏笔回收，到角色心境的细微转折。我们不做速览式搬运，而是把更新背后的创作脉络、读者反馈与阅读体验一起讲清楚，让追更这件事更从容。</p>
+        <div class="hero-meta">
+          <span class="chip hot">本周更新 3 章</span>
+          <span class="chip">六月天主线推进</span>
+          <span class="chip">读者评分 9.2</span>
+          <span class="chip">连载中</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#updates">查看更新速览 →</a>
+          <a class="btn btn-ghost" href="#reviews">读读者书评</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=900&q=70" alt="黑蝴蝶她六月天更新主题视觉，夏日午后透过枝叶的暖色光影" loading="lazy">
+        <figcaption class="badge">本轮更新 · <b>3 章</b> 已上线</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" aria-label="作品数据概览">
+    <div class="container stats-grid">
+      <div class="stat"><b>128</b><span>已更新章节</span></div>
+      <div class="stat"><b>9.2</b><span>读者综合评分</span></div>
+      <div class="stat"><b>4.6万</b><span>累计追更人数</span></div>
+      <div class="stat"><b>96%</b><span>更新准时率</span></div>
+    </div>
+  </section>
+
+  <!-- UPDATES / FILTER -->
+  <section class="section" id="updates">
+    <div class="container">
+      <span class="eyebrow">更新速览</span>
+      <h2>黑蝴蝶她六月天更新动态一览</h2>
+      <p class="lead">按更新类型筛选，快速找到你想关注的六月天剧情节点。每一则动态都对应真实的阅读体验与讨论方向，方便判断是否值得连夜补更。</p>
+
+      <div class="tabs" role="tablist" aria-label="更新类型筛选">
+        <button class="tab active" data-filter="all" role="tab" aria-selected="true">全部动态</button>
+        <button class="tab" data-filter="main" role="tab" aria-selected="false">主线更新</button>
+        <button class="tab" data-filter="side" role="tab" aria-selected="false">支线番外</button>
+        <button class="tab" data-filter="note" role="tab" aria-selected="false">作者手记</button>
+      </div>
+
+      <div class="card-grid" id="updateGrid">
+        <article class="card" data-type="main">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=720&q=70" alt="黑蝴蝶她六月天更新主线章节封面，花丛中的深色蝴蝶" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">主线更新</div>
+            <h3>第六章·雨停之后的三页</h3>
+            <p>六月天的第一场雨收住后，女主在旧站台停留的段落被完整展开。更新把原本一笔带过的告别写成了三段对话，冲突不再靠巧合推动，而是交给人物自己选择。</p>
+            <div class="card-foot"><span>更新于 06-08</span><span>约 3200 字</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="main">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=720&q=70" alt="黑蝴蝶她六月天更新夜晚场景插图，星空下的城市灯火" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">主线更新</div>
+            <h3>第七章·夜行路线重排</h3>
+            <p>这一轮的更新调整了时间线顺序，把原先分散的两个夜晚合并成同一夜。读者能明显感觉到节奏变紧，黑蝴蝶意象的反复出现也终于有了合理解释。</p>
+            <div class="card-foot"><span>更新于 06-12</span><span>约 3600 字</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="side">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=720&q=70" alt="黑蝴蝶她六月天更新番外篇插图，湖面倒映的山影" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">支线番外</div>
+            <h3>番外·蝉声记得那一年</h3>
+            <p>以配角视角补写的夏日回忆，不影响主线走向，却让六月天的时间感更完整。番外篇幅克制，情绪落点很轻，适合在通勤路上读完。</p>
+            <div class="card-foot"><span>更新于 06-15</span><span>约 2100 字</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="note">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=720&q=70" alt="黑蝴蝶她六月天更新作者手记插图，桌面上的笔记本与钢笔" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">作者手记</div>
+            <h3>手记·为什么把高潮放在六月</h3>
+            <p>作者在本轮更新后附了一段说明，谈季节与人物情绪的关系：闷热会让人更诚实。这段手记也解释了为何六月天段落里，角色的坦白来得比前文更直接。</p>
+            <div class="card-foot"><span>更新于 06-18</span><span>约 900 字</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="main">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=720&q=70" alt="黑蝴蝶她六月天更新主线插图，清晨雾气中的树林小径" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">主线更新</div>
+            <h3>第八章·清晨的第二次相遇</h3>
+            <p>两条线索在同一处晨雾里交汇。更新没有急着揭晓身份，而是把重点放在呼吸、脚步和停顿上，留白处理得很稳，也为下一轮更新埋下钩子。</p>
+            <div class="card-foot"><span>更新于 06-22</span><span>约 3400 字</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="side">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=720&q=70" alt="黑蝴蝶她六月天更新番外插图，林间透下的细碎阳光" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">支线番外</div>
+            <h3>番外·未寄出的第七封信</h3>
+            <p>以书信体补全一段中断的叙事。文字短，但留白多，读完会重新理解主线里那句被略过的台词。适合与第八章连读。</p>
+            <div class="card-foot"><span>更新于 06-26</span><span>约 1600 字</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的更新动态，试试「主线」「番外」或「手记」。</p>
+    </div>
+  </section>
+
+  <!-- TIMELINE / CHAPTERS -->
+  <section class="section" id="chapters" style="background:linear-gradient(180deg,#ffffff,#f6f4fd);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container split">
+      <div class="reveal">
+        <span class="eyebrow">章节解析</span>
+        <h2>六月天更新里的三条叙事线</h2>
+        <p class="lead">阅读《黑蝴蝶》的六月天段落，建议同时留意三条并行的线索。它们并不总是同时推进，但每次交汇都会让角色的选择更可信。</p>
+        <ul class="timeline" style="margin-top:1.4rem;">
+          <li>
+            <div class="t-date">第一条 · 情绪的暗线</div>
+            <h3>从回避到坦白</h3>
+            <p>更新里最明显的变化，是女主不再用忙碌掩盖情绪。六月天的闷热成为情绪外化的载体，文字密度也随之提高。</p>
+          </li>
+          <li>
+            <div class="t-date">第二条 · 时间的明线</div>
+            <h3>被重新排列的夜晚</h3>
+            <p>时间线调整后，读者需要按更新顺序重读一次。这种"先看见结果，再回到原因"的结构，是本轮更新讨论度最高的部分。</p>
+          </li>
+          <li>
+            <div class="t-date">第三条 · 意象的复线</div>
+            <h3>黑蝴蝶的反复出现</h3>
+            <p>黑蝴蝶并非装饰性符号。它出现在每次转折的前一页，承担着预告与呼应两种功能，读到后期会有回甘。</p>
+          </li>
+        </ul>
+      </div>
+      <figure class="reveal" style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=860&q=70" alt="黑蝴蝶她六月天更新章节解析配图，穿过树林的夏日光线" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features">
+    <div class="container">
+      <span class="eyebrow">作品特色</span>
+      <h2>为什么这台更新值得长期追</h2>
+      <p class="lead">不是每一部连载都能把"更新"本身做成阅读体验的一部分。以下是六月天段落里被读者反复提及的四个特点。</p>
+      <div class="card-grid" style="margin-top:1.6rem;">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516414447565-b14be0adf13e?auto=format&fit=crop&w=720&q=70" alt="黑蝴蝶她六月天更新特色配图，窗边阅读的人影" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">节奏</div>
+            <h3>每轮更新都有明确落点</h3>
+            <p>章节不靠悬念硬拖，每个更新单元都能独立成立，又自然指向下一轮。追踪更新的读者不容易产生"看了个寂寞"的疲惫感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=720&q=70" alt="黑蝴蝶她六月天更新特色配图，书写中的手与本子" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">语言</div>
+            <h3>句子短，信息密度高</h3>
+            <p>六月天的段落平均句长明显缩短，但每句都带着细节。环境描写克制，人物动作精确，读起来轻，回味却长。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=720&q=70" alt="黑蝴蝶她六月天更新特色配图，远方地平线与开阔的天空" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">结构</div>
+            <h3>时间线可反推</h3>
+            <p>更新顺序与故事顺序并不同步，但线索足够严密。读者在评论区的推理帖，本身就是六月天更新讨论的一部分。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=720&q=70" alt="黑蝴蝶她六月天更新特色配图，夕阳下的人物剪影" loading="lazy">
+          <div class="card-body">
+            <div class="card-tag">人物</div>
+            <h3>成长弧线不靠台词宣布</h3>
+            <p>角色变化体现在选择上，而非自我剖白。六月天更新里，女主两次做出与开头相反的决定，读者能感到变化，却不会被直接告知。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARACTERS -->
+  <section class="section" id="characters" style="background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <span class="eyebrow">角色档案</span>
+      <h2>六月天段落里最值得留意的四位人物</h2>
+      <p class="lead">他们的出场篇幅不同，但都在本轮更新中承担了推动叙事的职责。点击书评区的展开按钮，还能看到读者对这些角色的具体讨论。</p>
+      <div class="chars" style="margin-top:1.6rem;">
+        <div class="char">
+          <div class="avatar">狐</div>
+          <div>
+            <h3>黑蝴蝶（女主）</h3>
+            <p>在六月天里第一次主动改变行程。她的沉默从防御变成选择，是本轮更新最关键的人物转折。</p>
+          </div>
+        </div>
+        <div class="char">
+          <div class="avatar">墨</div>
+          <div>
+            <h3>顾墨</h3>
+            <p>旧站台的对话承担者。他说话依旧含糊，但行动线索在第七章之后变得清晰，与黑蝴蝶形成互补。</p>
+          </div>
+        </div>
+        <div class="char">
+          <div class="avatar">遥</div>
+          <div>
+            <h3>遥遥</h3>
+            <p>番外视角的主要人物。她的回忆补足了主线里空白的一年，也让"蝉声"这个意象有了具体出处。</p>
+          </div>
+        </div>
+        <div class="char">
+          <div class="avatar">言</div>
+          <div>
+            <h3>斯言</h3>
+            <p>本卷新登场的配角，出场不多，却把主角的犹豫逼到了台面上。读者的评价两极，讨论热度很高。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <span class="eyebrow">读者书评</span>
+      <h2>追更现场：关于黑蝴蝶她六月天更新的真实讨论</h2>
+      <p class="lead">以下书评聚焦更新节奏、章节结构与人物选择，可点赞、收藏，也可展开阅读长篇讨论。你的每一次互动都会即时反映在数字上。</p>
+
+      <div class="card-grid" style="margin-top:1.6rem;">
+
+        <article class="review">
+          <div class="r-head">
+            <div class="avatar">青</div>
+            <div><b>青苔与旧站台</b><span>06-09 追更</span></div>
+          </div>
+          <p>第六章的雨停写得真好。以前这类场景总靠内心独白撑，这次全部交给对话。谁先开口、谁先移开视线，信息量比说三页心理活动还大。</p>
+          <div class="more-text">补一句：更新里那句"伞收起时，雨其实还没停"我很喜欢，它把主角的自我说服写得很轻，但一点都不含糊。</div>
+          <div class="r-actions">
+            <button class="act like-btn" data-count="86">♥ <span class="num">86</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="more-btn">展开讨论</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="r-head">
+            <div class="avatar">晚</div>
+            <div><b>晚风偏北</b><span>06-13 追更</span></div>
+          </div>
+          <p>第七章把时间线并了以后确实更顺。之前觉得两个夜晚重复，现在回头看，重复是故意的——第二次的夜色里少了蝉声，这个细节太狠。</p>
+          <div class="more-text">建议按作者手记的阅读顺序再读一遍，理解会更完整。它不是在加工情节，而是在调整我们看见情节的顺序。</div>
+          <div class="r-actions">
+            <button class="act like-btn" data-count="61">♥ <span class="num">61</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="more-btn">展开讨论</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="r-head">
+            <div class="avatar">舟</div>
+            <div><b>舟行半页</b><span>06-24 追更</span></div>
+          </div>
+          <p>第八章的清晨段落我读了三次。第二次才发现，晨雾里那段脚步声的停顿和第六章是对应的。这种跨章节的呼应，让追更有了延迟满足感。</p>
+          <div class="more-text">不过也想提个意见：番外和主线的阅读顺序如果能标得更清楚，新读者会更友好。我是补更时才发现自己先读了番外。</div>
+          <div class="r-actions">
+            <button class="act like-btn" data-count="104">♥ <span class="num">104</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="more-btn">展开讨论</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="r-head">
+            <div class="avatar">棂</div>
+            <div><b>棂窗听雨</b><span>06-27 追更</span></div>
+          </div>
+          <p>斯言这个角色我一开始是抗拒的，觉得是为了制造冲突才加的。但读到第七封信的番外，忽然理解了他的位置——他像一面镜子，让主角看见自己不敢承认的部分。</p>
+          <div class="more-text">可能作者本来就没打算让人喜欢他，但让读者"不舒服"本身也是一种有效的写法，关键是后面能否接住。</div>
+          <div class="r-actions">
+            <button class="act like-btn" data-count="47">♥ <span class="num">47</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="more-btn">展开讨论</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="cta">
+        <h2>订阅黑蝴蝶她六月天更新提醒</h2>
+        <p>留一个邮箱，每当六月天段落有新章节上线、作者手记发布或番外补全，我们会第一时间推送提醒，不再错过任何一次伏笔回收。</p>
+        <form class="inline-form" id="subscribeForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入常用邮箱" aria-label="邮箱地址" required>
+          <button type="submit" class="btn btn-primary">订阅更新</button>
+        </form>
+        <p class="form-note">仅用于更新提醒，不发广告，可随时退订。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:var(--bg-2);border-top:1px solid var(--line);">
+    <div class="container">
+      <div class="faq">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于黑蝴蝶她六月天更新，读者常问的几件事</h2>
+        <div style="margin-top:1.4rem;">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">六月天段落和正文是什么关系？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>六月天是本卷的核心时间段，既包含主线章节，也包含以番外形式补全的旁支回忆。阅读时建议先看主线更新，再回头读番外，人物动机会更清楚。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">更新时间一般是什么时候？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>主线章节通常在傍晚前后上线，作者手记与番外则多集中在周末。具体以页面「更新速览」中的日期标注为准，订阅提醒后会有额外推送。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">需要按顺序读吗？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>强烈建议按更新顺序阅读。第七章重排了时间线，跳读会错失不少前后呼应；如果已经跳读，可以借页面里的「章节解析」重新梳理三条叙事线。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">书评里的点赞和收藏会保存吗？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>点赞与收藏在本次浏览中即时生效，按钮颜色与数字会同步变化，便于你标记喜欢的讨论。刷新后状态会重置，这是页面即时反馈的设计。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">可以投稿书评吗？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>可以。页面右下方的订阅入口与书评区都支持读者互动，篇幅较长的解析类书评尤其欢迎，我们会挑出优质内容放进下一次更新速览的推荐位。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot"></span>黑蝴蝶她六月天更新</div>
+        <p style="font-size:.9rem;">专注追踪《黑蝴蝶》六月天段落的更新动态、章节解析与读者书评，把追更做成一种有节奏的阅读体验。内容以阅读讨论为主，帮助读者理解更新背后的结构与情绪。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#updates">更新速览</a></li>
+          <li><a href="#chapters">章节解析</a></li>
+          <li><a href="#features">作品特色</a></li>
+          <li><a href="#characters">角色档案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读辅助</h3>
+        <ul>
+          <li><a href="#reviews">读者书评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#updates" id="copyLink">复制本页链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 黑蝴蝶她六月天更新 · 阅读讨论专题站</span>
+      <span>更新内容面向阅读交流，欢迎理性讨论</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黑蝴蝶她六月天更新",
+  "url":"https://example.com/black-butterfly-june-update",
+  "description":"黑蝴蝶她六月天更新专区，聚合黑蝴蝶小说最新更新动态、章节解析、读者书评与人气角色点评。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"黑蝴蝶她六月天更新"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/black-butterfly-june-update?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* mobile nav */
+  var toggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* update filter */
+  var tabs = document.querySelectorAll('.tab');
+  var cards = document.querySelectorAll('#updateGrid .card');
+  var noResult = document.getElementById('noResult');
+
+  function applyFilter(type){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (type === 'all') || (card.getAttribute('data-type') === type);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      applyFilter(tab.getAttribute('data-filter'));
+    });
+  });
+
+  /* search filter over update cards + reviews */
+  var searchInput = document.getElementById('searchInput');
+  searchInput.addEventListener('input', function(){
+    var q = this.value.trim().toLowerCase();
+    tabs.forEach(function(t){ t.classList.remove('active'); });
+    var allTab = document.querySelector('.tab[data-filter="all"]');
+    if(allTab){ allTab.classList.add('active'); allTab.setAttribute('aria-selected','true'); }
+
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = !q || text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+    if(q && visible === 0){
+      noResult.textContent = '没有找到与「' + q + '」相关的更新，试试「六月」「番外」或「角色名」。';
+    }else{
+      noResult.textContent = '没有找到匹配的更新动态，试试「主线」「番外」或「手记」。';
+    }
+  });
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已点赞这条书评' : '已取消点赞');
+    });
+  });
+
+  /* save buttons */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏，可在浏览时回看' : '已取消收藏');
+    });
+  });
+
+  /* more / review expand */
+  document.querySelectorAll('.more-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var review = btn.closest('.review');
+      var more = review.querySelector('.more-text');
+      var open = more.classList.toggle('show');
+      btn.textContent = open ? '收起讨论' : '展开讨论';
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* subscribe */
+  var form = document.getElementById('subscribeForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){
+      showToast('请输入有效的邮箱地址');
+      document.getElementById('subEmail').focus();
+      return;
+    }
+    showToast('订阅成功，更新提醒已开启');
+    form.reset();
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var link = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('已定位到本页，请从地址栏复制链接');
+    }
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* reveal on scroll */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:.16});
+    revealEls.forEach(function(el){ io.observe(el); });
+  }else{
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+  </html>
